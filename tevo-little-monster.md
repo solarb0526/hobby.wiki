@@ -18,9 +18,11 @@ M280 S7 ; Lift BL Sensor
 
 ### End G-code
 
+```
 G92 E0
 G1 E-8.0 F9000
 M104 S0
 M140 S0
 G28 ; home x
 M84 ; disable motors
+```
