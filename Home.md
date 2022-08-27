@@ -23,8 +23,7 @@ flsun delta
 http://smoothieware.org/
 > moothie is a [free, opensource, high performance](http://smoothieware.org/start) and modular [G-code](http://smoothieware.org/supported-g-codes) interpreter and CNC control system for the powerful [Smoothieboard](http://smoothieware.org/smoothieboard) 32bits controller. It's designed to be very user-friendly and hacker-friendly.
 
-smoothieware gcode
-[smoothieware gcode](smoothieware gcode)
+[smoothieware gcode](smoothieware_gcode)
 
 https://marlinfw.org/
 > Marlin is an open source [firmware](https://en.wikipedia.org/wiki/Firmware) for the [RepRap](https://en.wikipedia.org/wiki/RepRap_project) family of replicating rapid prototypers — popularly known as “3D printers.” It was derived from [Sprinter](https://reprap.org/wiki/List_of_Firmware#Sprinter) and [grbl](https://reprap.org/wiki/Grbl#Grbl), and became a standalone [open source](https://en.wikipedia.org/wiki/Open-source_software) project on August 12, 2011 with its [Github release](https://github.com/MarlinFirmware/Marlin/commit/f850af5c1ca343ed65b94c4b9da5dd1ab4c4a53c). Marlin is licensed under the GPLv3 and is free for all applications.
