@@ -38,3 +38,30 @@ M140 S0
 G28 ; home x
 M84 ; disable motors
 ```
+
+```
+;FLAVOR:Repetier
+;TIME:106049
+;MINX:-93.1
+;MINY:-93.14
+;MINZ:0.3
+;MAXX:93.1
+;MAXY:93.088
+;MAXZ:183
+;Generated with Cura_SteamEngine main
+
+
+M109 S210 ; Set Extruder Temperature and Wait
+M82 ;absolute extrusion mode
+G28 ; home
+M280 S7.36 ; Move servo to S<position> where position is 0-100
+G1 X0 Y0 Z100 ; move while activating the tool
+M42; switches a general purpose I/O pin
+G21 ; all moves starting now have their units specified in millimeters
+G90 ; all moves starting now are in absolute coordinates.
+M82 ; Set absolute mode for extruder only
+G92 E0 ; set an offset for all coordinate systems
+G1 E-5 F3000
+G92 E0
+M106; FAN ON
+```
