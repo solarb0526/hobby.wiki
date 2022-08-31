@@ -65,3 +65,11 @@ G1 E-5 F3000
 G92 E0
 M106; FAN ON
 ```
+
+# printing parts
+
+Tevo little monster wire cover
+- https://www.thingiverse.com/thing:2214565
+
+https://www.thingiverse.com/thing:3624495
+- https://www.thingiverse.com/thing:3624495
