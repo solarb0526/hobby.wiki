@@ -8,7 +8,7 @@ anet a8 am8
 
 anet a8 plus
 
-ender3
+[Ender-3](Ender-3)
 
 flsun cube
 
