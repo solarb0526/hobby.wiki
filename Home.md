@@ -35,3 +35,7 @@ https://www.printables.com/
 https://www.thingiverse.com/
 
 https://pinshape.com/
+
+# board
+
+https://all3dp.com/2/3d-printer-controller-boards/
