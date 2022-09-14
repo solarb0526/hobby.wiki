@@ -39,3 +39,11 @@ https://pinshape.com/
 # board
 
 https://all3dp.com/2/3d-printer-controller-boards/
+
+# Fusion 360
+
+Fusion 360 Tutorial— What you need to know about importing into Fusion
+- https://www.youtube.com/watch?v=l7ViMKZPGKk
+
+Fusion 360 학습 자료
+- https://www.autodesk.co.kr/campaigns/fusion360-resource-center
