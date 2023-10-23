@@ -52,3 +52,7 @@ Fusion 360 학습 자료
 - https://www.autodesk.co.kr/campaigns/fusion360-resource-center
 
 [car](car)
+
+# mx master2 usb type c
+
+https://blog.adafruit.com/2019/06/18/adding-usb-c-and-a-larger-battery-to-a-logitech-mx-master-mouse-hackaday/
